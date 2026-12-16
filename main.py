@@ -1,10 +1,6 @@
 # Part 1: Load DATABASE_URL from the .env file
 import os
 from dotenv import load_dotenv
-from fastapi import FastAPI,HTTPException, Path, Query
-from pydantic import BaseModel, field_validator, computed_field,Field, EmailStr,validate_email 
-from fastapi.middleware.cors import CORSMiddleware
-
 
 load_dotenv()
 DATABASE_URL = os.getenv("DATABASE_URL")

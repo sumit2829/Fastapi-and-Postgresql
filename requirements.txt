@@ -3,4 +3,4 @@ uvicorn
 sqlalchemy
 python-dotenv
 psycopg2-binary
-pydantic[email]
+pydantic[email]  
